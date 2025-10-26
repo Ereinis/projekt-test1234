@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kendi i Inovacionit</title>
+    <link rel="icon" type="image/x-icon" href="images/favicon-32x32.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fuzzy+Bubbles:wght@400;700&family=Playwrite+DE+SAS:wght@100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    
+    <h1 class="header">Kendi i Inovacionit</h1>
+
+    <nav class="navbar">
+        <ul class="sidebar">
+            <!--<li><img src="images/shkolla_gjergj_kastrioti_lezhe-removebg-preview.png" alt="Imazhi i Shkolles 9-vjecare Gjergj Kastrioti Lezhe"></li>-->
+            <li class="close-button" onclick="hideSideBar()"><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="15px" viewBox="0 -960 960 960" width="15px" fill="#e3e3e3"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></li>
+            <li><a href="index.html">Faqja Kryesore</a></li>
+            <li><a href="tema1.html">Tema 1</a></li>
+            <li><a href="tema2.html">Tema 2</a></li>
+            <li><a href="tema3.html">Tema 3</a></li>
+            <li><a href="tema4.html">Tema 4</a></li>
+        </ul>
+        <ul class="navbarul">
+            <!--<li><img src="images/shkolla_gjergj_kastrioti_lezhe-removebg-preview.png" alt="Imazhi i Shkolles 9-vjecare Gjergj Kastrioti Lezhe"></li>-->
+            <li class="hideOnMobile"><a href="index.html">Faqja Kryesore</a></li>
+            <li class="hideOnMobile"><a href="tema1.html">Tema 1</a></li>
+            <li class="hideOnMobile"><a href="tema2.html">Tema 2</a></li>
+            <li class="hideOnMobile"><a href="tema3.html">Tema 3</a></li>
+            <li class="hideOnMobile"><a href="tema4.html">Tema 4</a></li>
+            <li class="menu-button" onclick=showSideBar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="48px" viewBox="0 -960 960 960" width="48px" fill="#e3e3e3"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="content">
+            <h1>Tema 1</h1>
+            <p>Kjo eshte faqja kryesore a projektit
+                "Kendi I Inovacionit". Ketu do te gjesh informacione reth
+                projektit tone.
+            </p>
+            <footer>Krijuar nga: Emer Mbiemer</footer>
+        </div>
+        <div class="content2">
+            <h1>Info per shkollen:</h1>
+            <p>Shkolla 9-vjeçare “Gjergj Kastrioti” në Lezhë është një nga institucionet arsimore më të njohura të qytetit.
+                 Ajo mban emrin e heroit kombëtar Gjergj Kastrioti Skënderbeu dhe ofron arsim për nxënësit e ciklit të ulët
+                  dhe atij të lartë 9-vjeçar. Pas dëmtimeve të tërmetit, godina e shkollës u rindërtua plotësisht me
+                   mbështetjen e programit EU4Schools dhe **UNDP Albania**, duke u kthyer në një mjedis modern dhe të sigurt
+                    për rreth 670 nxënës e mësues. Sot shkolla ofron kushte bashkëkohore mësimi, laboratorë të rinj dhe
+                     ambiente të përshtatshme për zhvillimin e aktiviteteve edukative e kulturore në qytetin e Lezhës.
+</p>
+            <footer>Krijuar nga: Emer Mbiemer</footer>
+        </div>
+    </main>
+
+    <script>
+        function showSideBar(){
+            const sidebar = document.querySelector('.sidebar')
+            sidebar.style.display = 'flex'
+        }
+        function hideSideBar(){
+            const sidebar = document.querySelector('.sidebar')
+            sidebar.style.display = 'none'
+        }
+    </script>
+</body>
+</html>
